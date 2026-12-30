@@ -1,15 +1,15 @@
 {
- "version": 24,
- "name": "0.32",
- "what": "Power shed in the graveyard, a hidden shovel, fan the Six-shooter, and no more safe spots",
+ "version": 25,
+ "name": "0.33",
+ "what": "The butcher always fills the bucket in two rounds, the east side is gated properly, and the guns are balanced",
  "win": {
-  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/files/estate-0.32-win.pck",
-  "sha": "9f05013510c0673ad5dd4a2728ec97e57df931b0d4e0ef7facd5614eac7e03f1",
-  "size": 7013040
+  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/files/estate-0.33-win.pck",
+  "sha": "6424930f9b74685fd8d98de1ae6e37fb899248f311cccee4a198f82d76408156",
+  "size": 7014704
  },
  "mac": {
-  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/files/estate-0.32-mac.pck",
-  "sha": "9f05013510c0673ad5dd4a2728ec97e57df931b0d4e0ef7facd5614eac7e03f1",
-  "size": 7013040
+  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/files/estate-0.33-mac.pck",
+  "sha": "6424930f9b74685fd8d98de1ae6e37fb899248f311cccee4a198f82d76408156",
+  "size": 7014704
  }
 }
