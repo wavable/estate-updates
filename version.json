@@ -1,15 +1,15 @@
 {
- "version": 23,
- "name": "0.31",
- "what": "A much meaner Demon King, a power shed, and everyone starts over on unlocks",
+ "version": 24,
+ "name": "0.32",
+ "what": "Power shed in the graveyard, a hidden shovel, fan the Six-shooter, and no more safe spots",
  "win": {
-  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/files/estate-0.31-win.pck",
-  "sha": "327b8b566386a4fb05a1cb95073410de265871abac4ef40f2ed08f39fe167a5f",
-  "size": 7010736
+  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/files/estate-0.32-win.pck",
+  "sha": "9f05013510c0673ad5dd4a2728ec97e57df931b0d4e0ef7facd5614eac7e03f1",
+  "size": 7013040
  },
  "mac": {
-  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/files/estate-0.31-mac.pck",
-  "sha": "327b8b566386a4fb05a1cb95073410de265871abac4ef40f2ed08f39fe167a5f",
-  "size": 7010736
+  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/files/estate-0.32-mac.pck",
+  "sha": "9f05013510c0673ad5dd4a2728ec97e57df931b0d4e0ef7facd5614eac7e03f1",
+  "size": 7013040
  }
 }
