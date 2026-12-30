@@ -1,15 +1,15 @@
 {
- "version": 19,
- "name": "0.27",
- "what": "Sewers, graves to dig up, a new map, and a lot of fixes",
+ "version": 20,
+ "name": "0.28",
+ "what": "The grate opens when the candles are lit, an easier cloaked demon, and everyone starts over on unlocks",
  "win": {
-  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/files/estate-0.27-win.pck",
-  "sha": "332721d77b47188da4d46b9b436062aff65b1aa734c8ec64d3dc5d478cfed6d6",
-  "size": 6971696
+  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/files/estate-0.28-win.pck",
+  "sha": "d06c963ad2ed3b5636abb3bf88627cddedb635da7d222eb0cd5d52b9b33afca7",
+  "size": 6976832
  },
  "mac": {
-  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/files/estate-0.27-mac.pck",
-  "sha": "332721d77b47188da4d46b9b436062aff65b1aa734c8ec64d3dc5d478cfed6d6",
-  "size": 6971696
+  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/files/estate-0.28-mac.pck",
+  "sha": "d06c963ad2ed3b5636abb3bf88627cddedb635da7d222eb0cd5d52b9b33afca7",
+  "size": 6976832
  }
 }
