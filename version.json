@@ -1,15 +1,15 @@
 {
- "version": 18,
- "name": "0.26",
- "what": "Took the computer and the secret stand-in out",
+ "version": 19,
+ "name": "0.27",
+ "what": "Sewers, graves to dig up, a new map, and a lot of fixes",
  "win": {
-  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/files/estate-0.26-win.pck",
-  "sha": "a3a01f3df4a1b675e6071609c9e972c909075cebca8c64c106c6d72b6bc0d1ba",
-  "size": 6826468
+  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/files/estate-0.27-win.pck",
+  "sha": "332721d77b47188da4d46b9b436062aff65b1aa734c8ec64d3dc5d478cfed6d6",
+  "size": 6971696
  },
  "mac": {
-  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/files/estate-0.26-mac.pck",
-  "sha": "a3a01f3df4a1b675e6071609c9e972c909075cebca8c64c106c6d72b6bc0d1ba",
-  "size": 6826468
+  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/files/estate-0.27-mac.pck",
+  "sha": "332721d77b47188da4d46b9b436062aff65b1aa734c8ec64d3dc5d478cfed6d6",
+  "size": 6971696
  }
 }
