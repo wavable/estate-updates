@@ -1,15 +1,15 @@
 {
- "version": 20,
- "name": "0.28",
- "what": "The grate opens when the candles are lit, an easier cloaked demon, and everyone starts over on unlocks",
+ "version": 21,
+ "name": "0.29",
+ "what": "The butcher wears his apron properly",
  "win": {
-  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/files/estate-0.28-win.pck",
-  "sha": "d06c963ad2ed3b5636abb3bf88627cddedb635da7d222eb0cd5d52b9b33afca7",
-  "size": 6976832
+  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/files/estate-0.29-win.pck",
+  "sha": "1a2bac9533fbeceae98a418e676442d0ed8af3cd9ed090c8a9af888bb35cef54",
+  "size": 6977296
  },
  "mac": {
-  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/files/estate-0.28-mac.pck",
-  "sha": "d06c963ad2ed3b5636abb3bf88627cddedb635da7d222eb0cd5d52b9b33afca7",
-  "size": 6976832
+  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/files/estate-0.29-mac.pck",
+  "sha": "1a2bac9533fbeceae98a418e676442d0ed8af3cd9ed090c8a9af888bb35cef54",
+  "size": 6977296
  }
 }
