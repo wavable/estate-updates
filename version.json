@@ -1,1 +1,15 @@
-{"version": 17, "name": "0.25"}
+{
+ "version": 18,
+ "name": "0.26",
+ "what": "Took the computer and the secret stand-in out",
+ "win": {
+  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/files/estate-0.26-win.pck",
+  "sha": "a3a01f3df4a1b675e6071609c9e972c909075cebca8c64c106c6d72b6bc0d1ba",
+  "size": 6826468
+ },
+ "mac": {
+  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/files/estate-0.26-mac.pck",
+  "sha": "a3a01f3df4a1b675e6071609c9e972c909075cebca8c64c106c6d72b6bc0d1ba",
+  "size": 6826468
+ }
+}
