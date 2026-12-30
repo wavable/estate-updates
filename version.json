@@ -1,15 +1,15 @@
 {
- "version": 21,
- "name": "0.29",
- "what": "The butcher wears his apron properly",
+ "version": 22,
+ "name": "0.30",
+ "what": "A real graveyard behind the church, a shed, and solid candles and parts",
  "win": {
-  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/files/estate-0.29-win.pck",
-  "sha": "1a2bac9533fbeceae98a418e676442d0ed8af3cd9ed090c8a9af888bb35cef54",
-  "size": 6977296
+  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/files/estate-0.30-win.pck",
+  "sha": "3914cfb76da362e6e28354b623e79dba2042e9b014e41dd49f8be1612f0c9825",
+  "size": 7000672
  },
  "mac": {
-  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/files/estate-0.29-mac.pck",
-  "sha": "1a2bac9533fbeceae98a418e676442d0ed8af3cd9ed090c8a9af888bb35cef54",
-  "size": 6977296
+  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/files/estate-0.30-mac.pck",
+  "sha": "3914cfb76da362e6e28354b623e79dba2042e9b014e41dd49f8be1612f0c9825",
+  "size": 7000672
  }
 }
