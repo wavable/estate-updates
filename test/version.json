@@ -1,15 +1,15 @@
 {
- "version": 2,
- "name": "Test 2",
- "what": "New shanty music, a sound when a step is done, horns on the ship and the ferry, and the junction box cables run into the water",
+ "version": 3,
+ "name": "Test 3",
+ "what": "Stronger guns, starting guns upgrade twice more, you choose which gun to give up, whole cords, and 8 players checked",
  "win": {
-  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/test/files/estate-test-2.pck",
-  "sha": "e9c38c978e4534f0530364179ae695104fab56f5fa52306c3177bdfecfb24d67",
-  "size": 11835212
+  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/test/files/estate-test-3.pck",
+  "sha": "f36a4bdba3c51810e4c4927c0d08f3b4279f11d339fdb442570b5b9a91ca0902",
+  "size": 11838812
  },
  "mac": {
-  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/test/files/estate-test-2.pck",
-  "sha": "e9c38c978e4534f0530364179ae695104fab56f5fa52306c3177bdfecfb24d67",
-  "size": 11835212
+  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/test/files/estate-test-3.pck",
+  "sha": "f36a4bdba3c51810e4c4927c0d08f3b4279f11d339fdb442570b5b9a91ca0902",
+  "size": 11838812
  }
 }
