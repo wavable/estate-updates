@@ -1,15 +1,15 @@
 {
- "version": 6,
- "name": "Test 6",
- "what": "Twice as much water, a new big ship you walk onto, a real shark, drowning, whole props everywhere, Tab scoreboard, arrows to friends, harder buoys, a song",
+ "version": 7,
+ "name": "Test 7",
+ "what": "Kraken fight rebuilt: ship shaped deck, build-up, everything comes out of the water, blue water, more zombies. New shark view, crane, lighthouse lever, meteorite places. Legs fixed after sitting.",
  "win": {
-  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/test/files/estate-test-6.pck",
-  "sha": "e793b38393310995962d4a0f90a9756abab86b3fa3a77e89d4c784f5b2812ec0",
-  "size": 17791816
+  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/test/files/estate-test-7.pck",
+  "sha": "1b3d1d1af2d8f467f728aaa0e85e9148353e81951520f97dd76efb12cc082be7",
+  "size": 18006400
  },
  "mac": {
-  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/test/files/estate-test-6.pck",
-  "sha": "e793b38393310995962d4a0f90a9756abab86b3fa3a77e89d4c784f5b2812ec0",
-  "size": 17791816
+  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/test/files/estate-test-7.pck",
+  "sha": "1b3d1d1af2d8f467f728aaa0e85e9148353e81951520f97dd76efb12cc082be7",
+  "size": 18006400
  }
 }
