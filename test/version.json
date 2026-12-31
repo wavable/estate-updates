@@ -1,15 +1,15 @@
 {
- "version": 9,
- "name": "Test 9",
- "what": "The Leviathan, a wonder weapon you build at the foot of the lighthouse from three parts. Only one player can have it, it can be put back for somebody else, and it is the only thing that opens the boat garage. The lighthouse keeper is redrawn and as big as a player.",
+ "version": 10,
+ "name": "Test 10",
+ "what": "The Hell Leviathan. There is a way down hidden in the church, and what is down there wants the Leviathan. The normal Leviathan no longer goes in the Gun-o-matic, the Hell Leviathan does, once. Neither can be bought.",
  "win": {
-  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/test/files/estate-test-9.pck",
-  "sha": "376bb7b531dc4855f7e8de9be9381414c9f761905eb5db5934eaee20b8c43b3e",
-  "size": 18066340
+  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/test/files/estate-test-10.pck",
+  "sha": "d0720feb65607c0ea4c6576ba96e54cc61e745f846780db93828862c146f3ee4",
+  "size": 18083380
  },
  "mac": {
-  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/test/files/estate-test-9.pck",
-  "sha": "376bb7b531dc4855f7e8de9be9381414c9f761905eb5db5934eaee20b8c43b3e",
-  "size": 18066340
+  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/test/files/estate-test-10.pck",
+  "sha": "d0720feb65607c0ea4c6576ba96e54cc61e745f846780db93828862c146f3ee4",
+  "size": 18083380
  }
 }
