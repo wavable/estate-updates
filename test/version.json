@@ -1,15 +1,15 @@
 {
- "version": 10,
- "name": "Test 10",
- "what": "The Hell Leviathan. There is a way down hidden in the church, and what is down there wants the Leviathan. The normal Leviathan no longer goes in the Gun-o-matic, the Hell Leviathan does, once. Neither can be bought.",
+ "version": 11,
+ "name": "Test 11",
+ "what": "Leviathan toned down with 20 shots, ferry fixed, carried parts are a small icon, no more freeze at the first grave",
  "win": {
-  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/test/files/estate-test-10.pck",
-  "sha": "d0720feb65607c0ea4c6576ba96e54cc61e745f846780db93828862c146f3ee4",
-  "size": 18083380
+  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/test/files/estate-test-11.pck",
+  "sha": "109fa61fc1bf788a70c34c2393329dfc086b9b40fa149f793612c5d3fa951dbe",
+  "size": 18093464
  },
  "mac": {
-  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/test/files/estate-test-10.pck",
-  "sha": "d0720feb65607c0ea4c6576ba96e54cc61e745f846780db93828862c146f3ee4",
-  "size": 18083380
+  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/test/files/estate-test-11.pck",
+  "sha": "109fa61fc1bf788a70c34c2393329dfc086b9b40fa149f793612c5d3fa951dbe",
+  "size": 18093464
  }
 }
