@@ -1,15 +1,15 @@
 {
- "version": 25,
- "name": "0.33",
- "what": "The butcher always fills the bucket in two rounds, the east side is gated properly, and the guns are balanced",
+ "version": 26,
+ "name": "0.34",
+ "what": "Eight new hats, a gold skin and a battle axe",
  "win": {
-  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/files/estate-0.33-win.pck",
-  "sha": "6424930f9b74685fd8d98de1ae6e37fb899248f311cccee4a198f82d76408156",
-  "size": 7014704
+  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/files/estate-0.34-win.pck",
+  "sha": "f17815540daa3848e1b3a21bf08df150db38eae567660ba57579d69b15b360bc",
+  "size": 7043952
  },
  "mac": {
-  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/files/estate-0.33-mac.pck",
-  "sha": "6424930f9b74685fd8d98de1ae6e37fb899248f311cccee4a198f82d76408156",
-  "size": 7014704
+  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/files/estate-0.34-mac.pck",
+  "sha": "f17815540daa3848e1b3a21bf08df150db38eae567660ba57579d69b15b360bc",
+  "size": 7043952
  }
 }
