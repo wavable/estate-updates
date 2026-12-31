@@ -1,15 +1,15 @@
 {
- "version": 5,
- "name": "Test 5",
- "what": "New shark fight: he swims under the water and leaps. Two new side secrets, two hidden characters and a hat to unlock.",
+ "version": 6,
+ "name": "Test 6",
+ "what": "Twice as much water, a new big ship you walk onto, a real shark, drowning, whole props everywhere, Tab scoreboard, arrows to friends, harder buoys, a song",
  "win": {
-  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/test/files/estate-test-5.pck",
-  "sha": "3fd27d909e55d5d234690117c968b1deaf542adcf6b7440b20deec0e7a28f99a",
-  "size": 12473800
+  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/test/files/estate-test-6.pck",
+  "sha": "e793b38393310995962d4a0f90a9756abab86b3fa3a77e89d4c784f5b2812ec0",
+  "size": 17791816
  },
  "mac": {
-  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/test/files/estate-test-5.pck",
-  "sha": "3fd27d909e55d5d234690117c968b1deaf542adcf6b7440b20deec0e7a28f99a",
-  "size": 12473800
+  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/test/files/estate-test-6.pck",
+  "sha": "e793b38393310995962d4a0f90a9756abab86b3fa3a77e89d4c784f5b2812ec0",
+  "size": 17791816
  }
 }
