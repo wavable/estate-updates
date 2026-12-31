@@ -1,15 +1,15 @@
 {
- "version": 7,
- "name": "Test 7",
- "what": "Kraken fight rebuilt: ship shaped deck, build-up, everything comes out of the water, blue water, more zombies. New shark view, crane, lighthouse lever, meteorite places. Legs fixed after sitting.",
+ "version": 8,
+ "name": "Test 8",
+ "what": "Nobody starts inside a box any more. No more lag when you pick up a part. Cheaper gates near the start. The ferry goes round in one loop and docks along each pier. The keeper looks like his picture and stays in the tavern. The shark shows its front and back when it swims straight at you or away. Skipped rounds no longer unlock hats. Each part has to be placed before the next step starts.",
  "win": {
-  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/test/files/estate-test-7.pck",
-  "sha": "1b3d1d1af2d8f467f728aaa0e85e9148353e81951520f97dd76efb12cc082be7",
-  "size": 18006400
+  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/test/files/estate-test-8.pck",
+  "sha": "de91c850393d570cafc57005552da13d668fce794cd317a1c8c71a814ef87eee",
+  "size": 18012096
  },
  "mac": {
-  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/test/files/estate-test-7.pck",
-  "sha": "1b3d1d1af2d8f467f728aaa0e85e9148353e81951520f97dd76efb12cc082be7",
-  "size": 18006400
+  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/test/files/estate-test-8.pck",
+  "sha": "de91c850393d570cafc57005552da13d668fce794cd317a1c8c71a814ef87eee",
+  "size": 18012096
  }
 }
