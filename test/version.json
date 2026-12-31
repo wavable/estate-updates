@@ -1,15 +1,15 @@
 {
- "version": 3,
- "name": "Test 3",
- "what": "Stronger guns, starting guns upgrade twice more, you choose which gun to give up, whole cords, and 8 players checked",
+ "version": 4,
+ "name": "Test 4",
+ "what": "Warehouse cannery with a crane, sandbar in open sea, ferry that steers, beach gate, chum bucket, beer cellar, hint previews, faster water",
  "win": {
-  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/test/files/estate-test-3.pck",
-  "sha": "f36a4bdba3c51810e4c4927c0d08f3b4279f11d339fdb442570b5b9a91ca0902",
-  "size": 11838812
+  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/test/files/estate-test-4.pck",
+  "sha": "d93b947e0393eeba97e9f466f27ded1b8bb44ce3f8c626b6b7e501c283ee91f9",
+  "size": 12385520
  },
  "mac": {
-  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/test/files/estate-test-3.pck",
-  "sha": "f36a4bdba3c51810e4c4927c0d08f3b4279f11d339fdb442570b5b9a91ca0902",
-  "size": 11838812
+  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/test/files/estate-test-4.pck",
+  "sha": "d93b947e0393eeba97e9f466f27ded1b8bb44ce3f8c626b6b7e501c283ee91f9",
+  "size": 12385520
  }
 }
