@@ -1,15 +1,15 @@
 {
- "version": 1,
- "name": "Test 1",
- "what": "The fishing town is in: a whole second map to try",
+ "version": 2,
+ "name": "Test 2",
+ "what": "New shanty music, a sound when a step is done, horns on the ship and the ferry, and the junction box cables run into the water",
  "win": {
-  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/test/files/estate-test-1.pck",
-  "sha": "96f771ee9d479f03080cfcdde0a64ec6c843023bf98d6e9f0e038226ad14ed98",
-  "size": 7863388
+  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/test/files/estate-test-2.pck",
+  "sha": "e9c38c978e4534f0530364179ae695104fab56f5fa52306c3177bdfecfb24d67",
+  "size": 11835212
  },
  "mac": {
-  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/test/files/estate-test-1.pck",
-  "sha": "96f771ee9d479f03080cfcdde0a64ec6c843023bf98d6e9f0e038226ad14ed98",
-  "size": 7863388
+  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/test/files/estate-test-2.pck",
+  "sha": "e9c38c978e4534f0530364179ae695104fab56f5fa52306c3177bdfecfb24d67",
+  "size": 11835212
  }
 }
