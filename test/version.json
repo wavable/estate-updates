@@ -1,0 +1,15 @@
+{
+ "version": 1,
+ "name": "Test 1",
+ "what": "The fishing town is in: a whole second map to try",
+ "win": {
+  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/test/files/estate-test-1.pck",
+  "sha": "96f771ee9d479f03080cfcdde0a64ec6c843023bf98d6e9f0e038226ad14ed98",
+  "size": 7863388
+ },
+ "mac": {
+  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/test/files/estate-test-1.pck",
+  "sha": "96f771ee9d479f03080cfcdde0a64ec6c843023bf98d6e9f0e038226ad14ed98",
+  "size": 7863388
+ }
+}
