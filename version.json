@@ -1,15 +1,15 @@
 {
- "version": 26,
- "name": "0.34",
- "what": "Eight new hats, a gold skin and a battle axe",
+ "version": 27,
+ "name": "0.35",
+ "what": "Zombies no longer get stuck, a proper battery, and no more double torches",
  "win": {
-  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/files/estate-0.34-win.pck",
-  "sha": "f17815540daa3848e1b3a21bf08df150db38eae567660ba57579d69b15b360bc",
-  "size": 7043952
+  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/files/estate-0.35-win.pck",
+  "sha": "795551f60a8ea169c0dc26b2d7d556add8de7aade08c235faef561e62dee78b0",
+  "size": 7049424
  },
  "mac": {
-  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/files/estate-0.34-mac.pck",
-  "sha": "f17815540daa3848e1b3a21bf08df150db38eae567660ba57579d69b15b360bc",
-  "size": 7043952
+  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/files/estate-0.35-mac.pck",
+  "sha": "795551f60a8ea169c0dc26b2d7d556add8de7aade08c235faef561e62dee78b0",
+  "size": 7049424
  }
 }
