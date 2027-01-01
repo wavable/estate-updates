@@ -1,15 +1,15 @@
 {
- "version": 15,
- "name": "Test 15",
- "what": "The load-in screen is four boxes that never change size: character, skin, hat and starting pistol. The map loads behind a black screen now, so nothing of it is seen beforehand, and the first round waits until it is done.",
+ "version": 16,
+ "name": "Test 16",
+ "what": "The big ship leaves as soon as everybody is aboard, also when zombies are stopped from the test menu. The Kraken's arms slide across the deck much faster. The camera no longer jumps next to the ship's cabin.",
  "win": {
-  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/test/files/estate-test-15.pck",
-  "sha": "d343b86163aed1e2db214f52e90321118f9abb54559cd85ec7d29ececea2c2a8",
-  "size": 49653904
+  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/test/files/estate-test-16.pck",
+  "sha": "13b01af7f98d59b68b7663fcecf60725093fec171edd44fc1589266f293a4460",
+  "size": 49653936
  },
  "mac": {
-  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/test/files/estate-test-15.pck",
-  "sha": "d343b86163aed1e2db214f52e90321118f9abb54559cd85ec7d29ececea2c2a8",
-  "size": 49653904
+  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/test/files/estate-test-16.pck",
+  "sha": "13b01af7f98d59b68b7663fcecf60725093fec171edd44fc1589266f293a4460",
+  "size": 49653936
  }
 }
