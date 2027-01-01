@@ -1,15 +1,15 @@
 {
- "version": 14,
- "name": "Test 14",
- "what": "The game is now called Gents' Estate. New load-in screen, and joining a friend is much quicker and shows that it is joining. In the town: the keeper comes for his beer, leaves his key and goes, half the cranking, the hatch stays shut, two ferries, you can dig with a part in your hands, a check mark or an X on the code board. The Leviathan has its own ammo and throws you further when you jump, and after the Kraken everybody can have one. The shark can be hit anywhere. The Kraken's arms look like the drawings and are fast from the start. Far fewer stutters.",
+ "version": 15,
+ "name": "Test 15",
+ "what": "The load-in screen is four boxes that never change size: character, skin, hat and starting pistol. The map loads behind a black screen now, so nothing of it is seen beforehand, and the first round waits until it is done.",
  "win": {
-  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/test/files/estate-test-14.pck",
-  "sha": "6b5ed7c3aca777865a4972059030715b59c6e61812cdb781881f5d8948d3ef8d",
-  "size": 49653616
+  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/test/files/estate-test-15.pck",
+  "sha": "d343b86163aed1e2db214f52e90321118f9abb54559cd85ec7d29ececea2c2a8",
+  "size": 49653904
  },
  "mac": {
-  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/test/files/estate-test-14.pck",
-  "sha": "6b5ed7c3aca777865a4972059030715b59c6e61812cdb781881f5d8948d3ef8d",
-  "size": 49653616
+  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/test/files/estate-test-15.pck",
+  "sha": "d343b86163aed1e2db214f52e90321118f9abb54559cd85ec7d29ececea2c2a8",
+  "size": 49653904
  }
 }
