@@ -1,15 +1,15 @@
 {
- "version": 13,
- "name": "Test 13",
- "what": "The fishing town is bigger: more grass and more room to run between the houses.",
+ "version": 14,
+ "name": "Test 14",
+ "what": "The game is now called Gents' Estate. New load-in screen, and joining a friend is much quicker and shows that it is joining. In the town: the keeper comes for his beer, leaves his key and goes, half the cranking, the hatch stays shut, two ferries, you can dig with a part in your hands, a check mark or an X on the code board. The Leviathan has its own ammo and throws you further when you jump, and after the Kraken everybody can have one. The shark can be hit anywhere. The Kraken's arms look like the drawings and are fast from the start. Far fewer stutters.",
  "win": {
-  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/test/files/estate-test-13.pck",
-  "sha": "c36e29ed7a6a40508aacac4b7a37b1223b3abf2ce7555fd7849d5dd2a9294e4f",
-  "size": 34110224
+  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/test/files/estate-test-14.pck",
+  "sha": "6b5ed7c3aca777865a4972059030715b59c6e61812cdb781881f5d8948d3ef8d",
+  "size": 49653616
  },
  "mac": {
-  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/test/files/estate-test-13.pck",
-  "sha": "c36e29ed7a6a40508aacac4b7a37b1223b3abf2ce7555fd7849d5dd2a9294e4f",
-  "size": 34110224
+  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/test/files/estate-test-14.pck",
+  "sha": "6b5ed7c3aca777865a4972059030715b59c6e61812cdb781881f5d8948d3ef8d",
+  "size": 49653616
  }
 }
