@@ -1,15 +1,15 @@
 {
- "version": 11,
- "name": "Test 11",
- "what": "Leviathan toned down with 20 shots, ferry fixed, carried parts are a small icon, no more freeze at the first grave",
+ "version": 12,
+ "name": "Test 12",
+ "what": "Every prop is solid from every side, no more flickering lights, wider docks, stairs you can walk up, piranhas are easier to hit, and the Leviathan counts as one of your three guns.",
  "win": {
-  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/test/files/estate-test-11.pck",
-  "sha": "109fa61fc1bf788a70c34c2393329dfc086b9b40fa149f793612c5d3fa951dbe",
-  "size": 18093464
+  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/test/files/estate-test-12.pck",
+  "sha": "6a39a55fa45a0cbadb82b283c6837c28081f93a4bedcc62c2bbf0cb314463145",
+  "size": 34110064
  },
  "mac": {
-  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/test/files/estate-test-11.pck",
-  "sha": "109fa61fc1bf788a70c34c2393329dfc086b9b40fa149f793612c5d3fa951dbe",
-  "size": 18093464
+  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/test/files/estate-test-12.pck",
+  "sha": "6a39a55fa45a0cbadb82b283c6837c28081f93a4bedcc62c2bbf0cb314463145",
+  "size": 34110064
  }
 }
