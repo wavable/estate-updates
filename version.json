@@ -1,15 +1,15 @@
 {
- "version": 30,
- "name": "0.38",
- "what": "Safer ferry landings, no fighting on the ferries, easier stairs, later special rounds, and a second game starts fresh",
+ "version": 31,
+ "name": "0.39",
+ "what": "A faster shark, a busier garage lockdown, a shovel to find, a stricter color game, and dearer ammo for the special guns",
  "win": {
-  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/files/estate-0.38-win.pck",
-  "sha": "9510af23b9d8e71a317fce388740ed649ce243a0f71fd94fdc71d709469aa9b2",
-  "size": 49658288
+  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/files/estate-0.39-win.pck",
+  "sha": "0d5aa0bf0957ab015ed8a8e643b308266014d5eb7c2cfb080a8ad88db2f129f8",
+  "size": 49659840
  },
  "mac": {
-  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/files/estate-0.38-mac.pck",
-  "sha": "9510af23b9d8e71a317fce388740ed649ce243a0f71fd94fdc71d709469aa9b2",
-  "size": 49658288
+  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/files/estate-0.39-mac.pck",
+  "sha": "0d5aa0bf0957ab015ed8a8e643b308266014d5eb7c2cfb080a8ad88db2f129f8",
+  "size": 49659840
  }
 }
