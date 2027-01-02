@@ -1,15 +1,15 @@
 {
- "version": 29,
- "name": "0.37",
- "what": "The Fishing Town is open, and you can see every character at once",
+ "version": 30,
+ "name": "0.38",
+ "what": "Safer ferry landings, no fighting on the ferries, easier stairs, later special rounds, and a second game starts fresh",
  "win": {
-  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/files/estate-0.37-win.pck",
-  "sha": "d78e59b51163d35dd4233e429109f806d2ca4fad85952bf2228cbd5ae3028844",
-  "size": 49654208
+  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/files/estate-0.38-win.pck",
+  "sha": "9510af23b9d8e71a317fce388740ed649ce243a0f71fd94fdc71d709469aa9b2",
+  "size": 49658288
  },
  "mac": {
-  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/files/estate-0.37-mac.pck",
-  "sha": "d78e59b51163d35dd4233e429109f806d2ca4fad85952bf2228cbd5ae3028844",
-  "size": 49654208
+  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/files/estate-0.38-mac.pck",
+  "sha": "9510af23b9d8e71a317fce388740ed649ce243a0f71fd94fdc71d709469aa9b2",
+  "size": 49658288
  }
 }
