@@ -1,15 +1,15 @@
 {
- "version": 33,
- "name": "0.41",
- "what": "A smaller pile of dirt for the shovel",
+ "version": 34,
+ "name": "0.42",
+ "what": "Even more zombies in the garage lockdown",
  "win": {
-  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/files/estate-0.41-win.pck",
-  "sha": "ba515b0289f4afa0069ee0b32f218a9ff288659efa852e1522b5b0d40a65ed2b",
-  "size": 49660708
+  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/files/estate-0.42-win.pck",
+  "sha": "194bea103e09bb10ba144f93755c000a92cc99c1ffa687ad6e9d01cb1794b353",
+  "size": 49660724
  },
  "mac": {
-  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/files/estate-0.41-mac.pck",
-  "sha": "ba515b0289f4afa0069ee0b32f218a9ff288659efa852e1522b5b0d40a65ed2b",
-  "size": 49660708
+  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/files/estate-0.42-mac.pck",
+  "sha": "194bea103e09bb10ba144f93755c000a92cc99c1ffa687ad6e9d01cb1794b353",
+  "size": 49660724
  }
 }
