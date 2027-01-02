@@ -1,15 +1,15 @@
 {
- "version": 27,
- "name": "0.35",
- "what": "Zombies no longer get stuck, a proper battery, and no more double torches",
+ "version": 28,
+ "name": "0.36",
+ "what": "New name, a new character select, faster joining and a lot less lag",
  "win": {
-  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/files/estate-0.35-win.pck",
-  "sha": "795551f60a8ea169c0dc26b2d7d556add8de7aade08c235faef561e62dee78b0",
-  "size": 7049424
+  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/files/estate-0.36-win.pck",
+  "sha": "2a4202d64c46b356ada413a4a07ccdad5d0f72b986621c65fdb614e2cb0897ad",
+  "size": 49653888
  },
  "mac": {
-  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/files/estate-0.35-mac.pck",
-  "sha": "795551f60a8ea169c0dc26b2d7d556add8de7aade08c235faef561e62dee78b0",
-  "size": 7049424
+  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/files/estate-0.36-mac.pck",
+  "sha": "2a4202d64c46b356ada413a4a07ccdad5d0f72b986621c65fdb614e2cb0897ad",
+  "size": 49653888
  }
 }
