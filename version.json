@@ -1,15 +1,15 @@
 {
- "version": 32,
- "name": "0.40",
- "what": "The shovel has moved",
+ "version": 33,
+ "name": "0.41",
+ "what": "A smaller pile of dirt for the shovel",
  "win": {
-  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/files/estate-0.40-win.pck",
-  "sha": "c19e24578213ac0274f729a41fd184f890916c0a8464c6c3a25032a1e8bb907f",
-  "size": 49660000
+  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/files/estate-0.41-win.pck",
+  "sha": "ba515b0289f4afa0069ee0b32f218a9ff288659efa852e1522b5b0d40a65ed2b",
+  "size": 49660708
  },
  "mac": {
-  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/files/estate-0.40-mac.pck",
-  "sha": "c19e24578213ac0274f729a41fd184f890916c0a8464c6c3a25032a1e8bb907f",
-  "size": 49660000
+  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/files/estate-0.41-mac.pck",
+  "sha": "ba515b0289f4afa0069ee0b32f218a9ff288659efa852e1522b5b0d40a65ed2b",
+  "size": 49660708
  }
 }
