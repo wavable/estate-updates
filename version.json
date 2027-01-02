@@ -1,15 +1,15 @@
 {
- "version": 28,
- "name": "0.36",
- "what": "New name, a new character select, faster joining and a lot less lag",
+ "version": 29,
+ "name": "0.37",
+ "what": "The Fishing Town is open, and you can see every character at once",
  "win": {
-  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/files/estate-0.36-win.pck",
-  "sha": "2a4202d64c46b356ada413a4a07ccdad5d0f72b986621c65fdb614e2cb0897ad",
-  "size": 49653888
+  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/files/estate-0.37-win.pck",
+  "sha": "d78e59b51163d35dd4233e429109f806d2ca4fad85952bf2228cbd5ae3028844",
+  "size": 49654208
  },
  "mac": {
-  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/files/estate-0.36-mac.pck",
-  "sha": "2a4202d64c46b356ada413a4a07ccdad5d0f72b986621c65fdb614e2cb0897ad",
-  "size": 49653888
+  "url": "https://raw.githubusercontent.com/wavable/estate-updates/main/files/estate-0.37-mac.pck",
+  "sha": "d78e59b51163d35dd4233e429109f806d2ca4fad85952bf2228cbd5ae3028844",
+  "size": 49654208
  }
 }
